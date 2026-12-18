@@ -4,13 +4,28 @@ Personalização minimalista em preto, branco e cinza para **POCO X3 Pro / MIUI*
 
 > **Seu papel de parede não será alterado.** O pack não baixa, troca, edita nem aplica wallpaper.
 
-## Comece pelo assistente
+## Comece pelo assistente web
 
-Abra o [ASSISTENTE INTERATIVO](https://miguelvelosopc-beep.github.io/POCO-MONOCHROME/) quando o GitHub Pages terminar a publicação. Ele tem checklist com progresso salvo no navegador, links oficiais da Play Store, tutoriais e suporte offline após o primeiro carregamento.
+Abra o [ASSISTENTE INTERATIVO](https://miguelvelosopc-beep.github.io/POCO-MONOCHROME/) depois da publicação do GitHub Pages. Ele tem checklist com progresso salvo no navegador, links oficiais da Play Store, tutoriais e suporte offline após o primeiro carregamento.
 
-Se o endereço ainda não abrir, entre na aba **Actions** deste repositório e confira a execução “Publish POCO MONOCHROME”. A primeira publicação pode levar alguns minutos. Se o GitHub solicitar configuração do Pages, em Settings → Pages escolha **GitHub Actions** como fonte.
+Se ainda não abrir:
+1. Abra a aba [Actions](https://github.com/miguelvelosopc-beep/POCO-MONOCHROME/actions).
+2. Veja se **Publish POCO MONOCHROME** concluiu.
+3. Se o GitHub pedir configuração, vá em Settings → Pages e escolha **GitHub Actions** como fonte.
 
-## Instalação rápida
+## Aplicativo Android (APK)
+
+Também há um projeto Android nativo em `android/`. Ele apresenta um checklist escuro, guarda o progresso no aparelho e abre os links oficiais da Play Store. Não solicita permissões especiais e não altera configurações do sistema.
+
+O workflow **Build Android APK** compila o APK de teste automaticamente. Quando a execução terminar:
+1. Abra [Actions](https://github.com/miguelvelosopc-beep/POCO-MONOCHROME/actions).
+2. Entre na execução **Build Android APK** mais recente.
+3. Na seção **Artifacts**, baixe `POCO-MONOCHROME-debug-apk`.
+4. Extraia o ZIP e instale `app-debug.apk` no seu POCO. O Android pode pedir que você autorize a instalação para esse arquivo; só prossiga se o arquivo veio deste repositório.
+
+O APK é um assistente, não um instalador silencioso. Android exige confirmação para instalar apps, trocar launcher e alterar configurações protegidas.
+
+## Instalação rápida do visual
 
 1. Instale [Niagara Launcher](https://play.google.com/store/apps/details?id=bitpit.launcher) pela Play Store.
 2. Abra e defina-o como tela inicial padrão.
@@ -24,12 +39,6 @@ Se o endereço ainda não abrir, entre na aba **Actions** deste repositório e c
 - [Configuração do Niagara](launcher/niagara.md)
 - [Ajustes seguros da MIUI](miui/ajustes.md)
 - [Widget KWGT](widgets/kwgt.md)
-
-## O que o assistente faz — e não faz
-
-O assistente é um pequeno aplicativo web instalável (PWA). Ele orienta cada etapa, mantém o progresso no armazenamento local do navegador e pode abrir links da Play Store. O service worker guarda os arquivos principais para uso offline depois da primeira visita.
-
-Ele **não instala aplicativos em silêncio, não troca configurações protegidas automaticamente e não pede root/ADB**. Android exige confirmação para essas ações; faça-as diretamente no aparelho.
 
 ## Reverter
 
