@@ -1,0 +1,1 @@
+{"name":"POCO MONOCHROME","short_name":"MONOCHROME","description":"Assistente minimalista para POCO X3 Pro","start_url":"./","scope":"./","display":"standalone","background_color":"#090909","theme_color":"#101010","icons":[{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
