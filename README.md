@@ -1,63 +1,40 @@
 # POCO MONOCHROME
 
-Personalização minimalista em preto, branco e cinza para o **POCO X3 Pro / MIUI**.
+Personalização minimalista em preto, branco e cinza para **POCO X3 Pro / MIUI**.
 
-> **Este pack NÃO troca, apaga, baixa nem aplica papel de parede.** Seu wallpaper atual permanece como está.
+> **Seu papel de parede não será alterado.** O pack não baixa, troca, edita nem aplica wallpaper.
+
+## Comece pelo assistente
+
+Abra o [ASSISTENTE INTERATIVO](https://miguelvelosopc-beep.github.io/POCO-MONOCHROME/) quando o GitHub Pages terminar a publicação. Ele tem checklist com progresso salvo no navegador, links oficiais da Play Store, tutoriais e suporte offline após o primeiro carregamento.
+
+Se o endereço ainda não abrir, entre na aba **Actions** deste repositório e confira a execução “Publish POCO MONOCHROME”. A primeira publicação pode levar alguns minutos. Se o GitHub solicitar configuração do Pages, em Settings → Pages escolha **GitHub Actions** como fonte.
 
 ## Instalação rápida
 
-Tudo é feito pelo celular. Não precisa de root, desbloquear bootloader ou instalar ROM.
+1. Instale [Niagara Launcher](https://play.google.com/store/apps/details?id=bitpit.launcher) pela Play Store.
+2. Abra e defina-o como tela inicial padrão.
+3. Escolha de 4 a 6 apps favoritos e deixe os demais na lista.
+4. Ative aparência escura e texto claro, se disponível.
+5. Opcional: instale [Whicons](https://play.google.com/store/apps/details?id=com.whicons.iconpack) e [KWGT](https://play.google.com/store/apps/details?id=org.kustom.widget).
 
-### 1. Instale os aplicativos
+## Documentação
 
-- [Niagara Launcher](https://play.google.com/store/apps/details?id=bitpit.launcher) — tela inicial minimalista.
-- [Whicons](https://play.google.com/store/apps/details?id=com.whicons.iconpack) — ícones brancos (opcional).
-- [KWGT](https://play.google.com/store/apps/details?id=org.kustom.widget) — widget de relógio/data (opcional).
-
-Instale primeiro o Niagara. Whicons e KWGT são opcionais.
-
-### 2. Ative o Niagara
-
-1. Abra o Niagara.
-2. Quando o Android perguntar pelo app de início, escolha **Niagara Launcher**.
-3. Se não aparecer: Configurações > Apps > Apps padrão > Launcher/Tela inicial > Niagara. O caminho pode variar.
-4. Escolha de 4 a 6 favoritos: Telefone, WhatsApp, Câmera, Mensagens e os apps que realmente usa.
-5. Deixe os demais na lista alfabética.
-
-### 3. Aplique o visual
-
-1. Toque e segure a tela inicial para abrir as configurações do Niagara.
-2. Em Aparência/Look, escolha tema escuro e texto claro, se essas opções estiverem disponíveis na sua versão.
-3. Em ícones, selecione Whicons se o seletor de pacotes estiver disponível.
-4. Evite widgets grandes e elementos coloridos.
-5. **Não abra nem altere a opção de papel de parede.**
-
-### 4. Ajuste a MIUI
-
-Siga [miui/ajustes.md](miui/ajustes.md).
-
-### 5. Widget opcional
-
-Siga [widgets/kwgt.md](widgets/kwgt.md). É possível criar um relógio/data simples; alguns presets de terceiros exigem KWGT Pro. Não é necessário comprar nada para usar o Niagara.
-
-## Arquivos do pack
-
-- [Checklist de instalação](CHECKLIST.md)
+- [Checklist](CHECKLIST.md)
 - [Configuração do Niagara](launcher/niagara.md)
 - [Ajustes seguros da MIUI](miui/ajustes.md)
 - [Widget KWGT](widgets/kwgt.md)
 
-## Sobre instalação automática
+## O que o assistente faz — e não faz
 
-Este repositório é um **guia pronto e organizado**, não um APK instalador. Android/MIUI exige confirmação do usuário para instalar apps, trocar o launcher padrão e conceder permissões especiais. Um pacote comum não pode configurar tudo silenciosamente. Por segurança, não há root, ADB obrigatório ou mudanças irreversíveis.
+O assistente é um pequeno aplicativo web instalável (PWA). Ele orienta cada etapa, mantém o progresso no armazenamento local do navegador e pode abrir links da Play Store. O service worker guarda os arquivos principais para uso offline depois da primeira visita.
+
+Ele **não instala aplicativos em silêncio, não troca configurações protegidas automaticamente e não pede root/ADB**. Android exige confirmação para essas ações; faça-as diretamente no aparelho.
 
 ## Reverter
 
-- Para voltar ao launcher antigo: Configurações > Apps > Apps padrão > Launcher/Tela inicial.
-- Whicons e KWGT podem ser removidos em Configurações > Apps.
-- Se mudar animações, volte aos valores anteriores nas Opções do desenvolvedor.
-- O papel de parede nunca é modificado por este pack.
+Para voltar ao launcher anterior, abra Configurações → Apps → Apps padrão → Launcher/Tela inicial. Whicons e KWGT podem ser removidos como qualquer aplicativo. As alterações opcionais de animação podem ser revertidas para 1x.
 
 ## Compatibilidade
 
-Pensado para POCO X3 Pro com MIUI. O aparelho usa painel **IPS LCD**, não AMOLED: o modo escuro muda a aparência, mas não oferece a mesma economia de energia de uma tela OLED/AMOLED.
+Pensado para POCO X3 Pro com MIUI. A tela do aparelho é **IPS LCD**, não AMOLED; o tema escuro é visual e não proporciona a economia típica de um painel OLED.
